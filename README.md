@@ -2,6 +2,10 @@
 <h3 align="center"><i>A Near Photo-Realistic Interactable Framework for Embodied AI Agents</i></h3>
 
 <p align="center">
+    <a href="https://github.com/allenai/ai2thor/blob/main/README.zh.md"><b>简体中文</b></a> | <b>English</b>
+</p>
+
+<p align="center">
     <a href="//travis-ci.org/allenai/ai2thor" target="_blank">
         <img src="https://travis-ci.org/allenai/ai2thor.svg?branch=main">
     </a>
